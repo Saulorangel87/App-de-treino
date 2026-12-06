@@ -1,7 +1,7 @@
 import type { Locale } from './i18n';
 import { UPDATE_NOTES_EN } from './release.en';
 
-export const APP_VERSION = '0.41.4';
+export const APP_VERSION = '0.41.5';
 
 export type UpdateNote = Readonly<{
   version: string;
@@ -10,6 +10,12 @@ export type UpdateNote = Readonly<{
 }>;
 
 export const UPDATE_NOTES: readonly UpdateNote[] = [
+  {
+    version: '0.41.5',
+    title: 'Componentes internos atualizados',
+    description:
+      'Atualizamos componentes internos do Cadência, como os ícones das telas, as ferramentas que montam o app e a imagem base do servidor do site. Foi uma atualização preventiva. Nada muda no seu plano nem nos seus dados.',
+  },
   {
     version: '0.41.4',
     title: 'Componentes internos atualizados',

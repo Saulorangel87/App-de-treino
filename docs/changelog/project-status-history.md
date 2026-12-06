@@ -1044,3 +1044,9 @@ Motivo: o visual anterior (sidebar verde-escura, verde-limão, títulos em serif
 - PRs do Dependabot #136 (`golang:1.26-alpine` em novo digest, build da API), #137 (`muktihari/fit 0.28.7`, leitor de `.fit`) e #138 (9 pacotes do frontend: lucide-react 1.77.0, tailwind-merge 3.7.1, @cloudflare/vite-plugin 1.70.1, @cloudflare/workers-types, oxfmt 0.79.0, oxlint 1.94.0, oxlint-tsgolint, vitest 5.1.1 e wrangler 4.166.0). Todos com CI verde; mesclados com squash; o CI do master passou em `9294e6b`.
 - Deploy em 24/11/2026 pelo `deploy.sh`: fast-forward `d2b9361` → `9294e6b`, backup `cadencia-20261124T210024Z.dump`, 0 migração pendente, API e frontend recriados. Smoke test público e autenticado = 200.
 - PR #139: versão visível `0.41.4`, com nota em português e inglês. Deploy pelo `deploy.sh`: `9294e6b` → `14c7632`, backup `cadencia-20261124T210819Z.dump`, só o frontend recriado, smoke test público e autenticado = 200, `0.41.4` no HTML público. Release `v0.41.4` publicada no GitHub.
+
+## Versão 0.41.5: dependências (06/12/2026)
+
+- PRs do Dependabot #141 (`node:22-bookworm-slim` em novo digest, imagem do frontend) e #142 (12 pacotes do frontend: lucide-react 1.83.0, @cloudflare/vite-plugin 1.70.2, @cloudflare/workers-types, @types/node, @types/react, oxfmt 0.80.0, oxlint 1.95.0, oxlint-tsgolint, shadcn 4.23.1, vite 8.4.0, vitest 5.1.2 e wrangler 4.169.0). Todos com CI verde; mesclados com squash; o CI do master passou em `f1e8df7`.
+- Deploy em 06/12/2026 pelo `deploy.sh`: fast-forward `14c7632` → `f1e8df7`, backup `cadencia-20261206T105809Z.dump`, 0 migração pendente, API e frontend recriados. Smoke test público e autenticado = 200.
+- Versão visível `0.41.5`, com nota em português e inglês, publicada pelo `deploy.sh` depois do merge deste PR (só o frontend recriado). Release `v0.41.5` no GitHub.
