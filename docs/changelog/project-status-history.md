@@ -1050,3 +1050,8 @@ Motivo: o visual anterior (sidebar verde-escura, verde-limão, títulos em serif
 - PRs do Dependabot #141 (`node:22-bookworm-slim` em novo digest, imagem do frontend) e #142 (12 pacotes do frontend: lucide-react 1.83.0, @cloudflare/vite-plugin 1.70.2, @cloudflare/workers-types, @types/node, @types/react, oxfmt 0.80.0, oxlint 1.95.0, oxlint-tsgolint, shadcn 4.23.1, vite 8.4.0, vitest 5.1.2 e wrangler 4.169.0). Todos com CI verde; mesclados com squash; o CI do master passou em `f1e8df7`.
 - Deploy em 06/12/2026 pelo `deploy.sh`: fast-forward `14c7632` → `f1e8df7`, backup `cadencia-20261206T105809Z.dump`, 0 migração pendente, API e frontend recriados. Smoke test público e autenticado = 200.
 - Versão visível `0.41.5`, com nota em português e inglês, publicada pelo `deploy.sh` depois do merge deste PR (só o frontend recriado). Release `v0.41.5` no GitHub.
+
+## Versão 0.41.6: dependências (09/12/2026)
+
+- PRs do Dependabot #143 (`cross-spawn` 7.1.0 → 7.1.2, dev, alerta crítico do Windows) e #144 (`terser` 5.51.4, build), mesclados em 08/12/2026 sem deploy; #146 (`golang.org/x/crypto` 0.60.0, API), #147 (`alpine` 3.24 → 3.25 na imagem da API) e #148 (8 pacotes do frontend: lucide-react 1.88.0, tailwind-merge 3.7.3, @cloudflare/vite-plugin 1.72.1, @cloudflare/workers-types, @playwright/test 1.65.2, @vitejs/plugin-react 6.3.1, @vitejs/plugin-rsc 0.5.41 e oxfmt 0.81.0), mesclados em 09/12/2026. Todos com CI verde, squash.
+- Versão visível `0.41.6`, com nota em português e inglês. Deploy único pelo `deploy.sh` depois do merge deste PR (API e frontend recriados, sem migração). Release `v0.41.6` no GitHub.
