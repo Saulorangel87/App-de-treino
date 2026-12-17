@@ -1061,3 +1061,11 @@ Motivo: o visual anterior (sidebar verde-escura, verde-limão, títulos em serif
 - PRs do Dependabot #150 (`node:22-bookworm-slim` em novo digest, imagem do frontend), #151 (`golang.org/x/crypto` 0.61.0, API), #152 (`golang:1.26-alpine` em novo digest, imagem da API), #153 (`muktihari/fit` 0.28.8, API) e #154 (8 pacotes do frontend: lucide-react 1.91.0, vite 8.4.2, wrangler 4.173.1, @playwright/test 1.66.0, oxfmt 0.82.0, oxlint 1.97.0, @cloudflare/workers-types e @types/node). Todos com CI verde; mesclados com squash (o #153 depois de rebase, por conflito no `go.mod`).
 - O #155 (`@cloudflare/vite-plugin` 1.72.1 → 2.0.3) não foi mesclado: o build falha (`pluginConfig.config is not a function`) e exige migrar o `vite.config.ts`.
 - Versão visível `0.41.7`, com nota em português e inglês. Deploy único pelo `deploy.sh` depois do merge deste PR (sem migração). Release `v0.41.7` no GitHub.
+
+## Versão 0.41.8: saída do plugin do Cloudflare (17/12/2026)
+
+- PRs #157 (`minimatch` 11.0.8, só desenvolvimento) e #158 (sai o `@cloudflare/vite-plugin`, com `wrangler` e `@cloudflare/workers-types`; o build passa a ser só do `vinext`).
+- `minimatch` 11.0.8 → 11.0.10 no próprio PR de versão: o alerta 77, criado no mesmo dia, atinge a 11.0.8.
+- Motivo: o `@cloudflare/vite-plugin` 2.x (#155, fechado) grava o build em `.cloudflare/output` e deixa o `dist/` sem servidor para o `vinext start`; o app não usa recursos do Workers.
+- `npm start` e `preview:pwa` usam `vinext start`; `npm run dev` roda o servidor em Node. O Worker de IA na Cloudflare é separado e não mudou.
+- Versão visível `0.41.8`, com nota em português e inglês. Deploy único pelo `deploy.sh` depois do merge deste PR (sem migração). Release `v0.41.8` no GitHub.
