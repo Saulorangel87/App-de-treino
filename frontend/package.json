@@ -8,8 +8,8 @@
   "scripts": {
     "dev": "vinext dev",
     "build": "vinext build",
-    "start": "wrangler dev --config dist/server/wrangler.json",
-    "preview:pwa": "wrangler dev --config dist/server/wrangler.json --port 3000",
+    "start": "vinext start",
+    "preview:pwa": "vinext start --port 3000",
     "lint": "oxlint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -31,8 +31,6 @@
     "vinext": "1.0.0-beta.8"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.1",
-    "@cloudflare/workers-types": "5.20261210.1",
     "@openai/sites-vite-plugin": "0.2.0",
     "@playwright/test": "1.66.0",
     "@tailwindcss/postcss": "4.3.5",
@@ -48,8 +46,7 @@
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
     "vite": "8.4.2",
-    "vitest": "5.1.2",
-    "wrangler": "4.173.1"
+    "vitest": "5.1.2"
   },
   "type": "module",
   "overrides": {
