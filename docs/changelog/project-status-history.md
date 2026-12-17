@@ -1055,3 +1055,9 @@ Motivo: o visual anterior (sidebar verde-escura, verde-limão, títulos em serif
 
 - PRs do Dependabot #143 (`cross-spawn` 7.1.0 → 7.1.2, dev, alerta crítico do Windows) e #144 (`terser` 5.51.4, build), mesclados em 08/12/2026 sem deploy; #146 (`golang.org/x/crypto` 0.60.0, API), #147 (`alpine` 3.24 → 3.25 na imagem da API) e #148 (8 pacotes do frontend: lucide-react 1.88.0, tailwind-merge 3.7.3, @cloudflare/vite-plugin 1.72.1, @cloudflare/workers-types, @playwright/test 1.65.2, @vitejs/plugin-react 6.3.1, @vitejs/plugin-rsc 0.5.41 e oxfmt 0.81.0), mesclados em 09/12/2026. Todos com CI verde, squash.
 - Versão visível `0.41.6`, com nota em português e inglês. Deploy único pelo `deploy.sh` depois do merge deste PR (API e frontend recriados, sem migração). Release `v0.41.6` no GitHub.
+
+## Versão 0.41.7: dependências (17/12/2026)
+
+- PRs do Dependabot #150 (`node:22-bookworm-slim` em novo digest, imagem do frontend), #151 (`golang.org/x/crypto` 0.61.0, API), #152 (`golang:1.26-alpine` em novo digest, imagem da API), #153 (`muktihari/fit` 0.28.8, API) e #154 (8 pacotes do frontend: lucide-react 1.91.0, vite 8.4.2, wrangler 4.173.1, @playwright/test 1.66.0, oxfmt 0.82.0, oxlint 1.97.0, @cloudflare/workers-types e @types/node). Todos com CI verde; mesclados com squash (o #153 depois de rebase, por conflito no `go.mod`).
+- O #155 (`@cloudflare/vite-plugin` 1.72.1 → 2.0.3) não foi mesclado: o build falha (`pluginConfig.config is not a function`) e exige migrar o `vite.config.ts`.
+- Versão visível `0.41.7`, com nota em português e inglês. Deploy único pelo `deploy.sh` depois do merge deste PR (sem migração). Release `v0.41.7` no GitHub.
