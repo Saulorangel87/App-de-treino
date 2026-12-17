@@ -1069,3 +1069,9 @@ Motivo: o visual anterior (sidebar verde-escura, verde-limão, títulos em serif
 - Motivo: o `@cloudflare/vite-plugin` 2.x (#155, fechado) grava o build em `.cloudflare/output` e deixa o `dist/` sem servidor para o `vinext start`; o app não usa recursos do Workers.
 - `npm start` e `preview:pwa` usam `vinext start`; `npm run dev` roda o servidor em Node. O Worker de IA na Cloudflare é separado e não mudou.
 - Versão visível `0.41.8`, com nota em português e inglês. Deploy único pelo `deploy.sh` depois do merge deste PR (sem migração). Release `v0.41.8` no GitHub.
+
+## Versão 0.41.9: cabeçalhos de segurança (17/12/2026)
+
+- Na Cloudflare, `cadencia.devsaulo.com.br` saiu da regra "Cabeçalho de segurança" e ganhou a regra "Cadência - sem Web Analytics": o domínio público voltou a entregar a CSP completa do app.
+- A API passa a enviar `Cache-Control: no-store` e `Content-Security-Policy: default-src 'none'; frame-ancestors 'none'`, e a regra de cabeçalhos da Cloudflare deixa de sobrescrever os do frontend e os da API.
+- Versão visível `0.41.9`, com nota em português e inglês. Release `v0.41.9` no GitHub.

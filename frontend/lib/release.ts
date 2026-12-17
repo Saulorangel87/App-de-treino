@@ -1,7 +1,7 @@
 import type { Locale } from './i18n';
 import { UPDATE_NOTES_EN } from './release.en';
 
-export const APP_VERSION = '0.41.8';
+export const APP_VERSION = '0.41.9';
 
 export type UpdateNote = Readonly<{
   version: string;
@@ -10,6 +10,12 @@ export type UpdateNote = Readonly<{
 }>;
 
 export const UPDATE_NOTES: readonly UpdateNote[] = [
+  {
+    version: '0.41.9',
+    title: 'Segurança reforçada',
+    description:
+      'O navegador volta a aplicar a política de segurança completa do Cadência, e as respostas do servidor com os seus dados passam a não ser guardadas em cache. Nada muda no seu plano nem nos seus dados.',
+  },
   {
     version: '0.41.8',
     title: 'Limpeza de componentes internos',
