@@ -4,6 +4,12 @@ import type { UpdateNote } from './release';
 // versão de cada posição). Ao publicar uma versão nova, escreva as duas.
 export const UPDATE_NOTES_EN: readonly UpdateNote[] = [
   {
+    version: '0.41.7',
+    title: 'Internal components updated',
+    description:
+      'We updated internal components of Cadência, such as the icons used on screens, the server cryptography library and the one that reads activity files. This was a preventive update. Nothing changes in your plan or your data.',
+  },
+  {
     version: '0.41.6',
     title: 'Security and internal components updated',
     description:
