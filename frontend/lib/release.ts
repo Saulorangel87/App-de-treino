@@ -1,7 +1,7 @@
 import type { Locale } from './i18n';
 import { UPDATE_NOTES_EN } from './release.en';
 
-export const APP_VERSION = '0.41.7';
+export const APP_VERSION = '0.41.8';
 
 export type UpdateNote = Readonly<{
   version: string;
@@ -10,6 +10,12 @@ export type UpdateNote = Readonly<{
 }>;
 
 export const UPDATE_NOTES: readonly UpdateNote[] = [
+  {
+    version: '0.41.8',
+    title: 'Limpeza de componentes internos',
+    description:
+      'Retiramos do Cadência ferramentas internas que não eram usadas e atualizamos um componente de desenvolvimento. Foi uma manutenção preventiva. Nada muda no seu plano nem nos seus dados.',
+  },
   {
     version: '0.41.7',
     title: 'Componentes internos atualizados',
