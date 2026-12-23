@@ -1075,3 +1075,8 @@ Motivo: o visual anterior (sidebar verde-escura, verde-limão, títulos em serif
 - Na Cloudflare, `cadencia.devsaulo.com.br` saiu da regra "Cabeçalho de segurança" e ganhou a regra "Cadência - sem Web Analytics": o domínio público voltou a entregar a CSP completa do app.
 - A API passa a enviar `Cache-Control: no-store` e `Content-Security-Policy: default-src 'none'; frame-ancestors 'none'`, e a regra de cabeçalhos da Cloudflare deixa de sobrescrever os do frontend e os da API.
 - Versão visível `0.41.9`, com nota em português e inglês. Release `v0.41.9` no GitHub.
+
+## Versão 0.41.10: dependências (23/12/2026)
+
+- PRs do Dependabot #161 (imagem golang), #162 (`x/crypto` 0.62.0), #163 (imagem alpine), #164 (imagem node), #165 (9 pacotes do frontend) e #166 (`postcss-selector-parser` 7.2.1, só desenvolvimento).
+- Sem migração e sem mudança visível. Versão `0.41.10` com nota em português e inglês. Release `v0.41.10` no GitHub.
