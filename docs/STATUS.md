@@ -14,7 +14,7 @@ Este é o documento de continuidade: curto e sempre atual. O diário cronológic
 | Túnel Cloudflare | `cloudflared 2026.10.5` (digest `sha256:1b1d34d0…`), só o túnel recriado em 27/10/2026 (PR #108), antes do deploy da `6cb0139`. Antes, `2026.10.3` (`sha256:faa8e0a1…`, PR #103, 25/10/2026) |
 | Migrações aplicadas | `000001` a `000039` (a `0.41.1` trouxe a `000039`; a `0.41.0` não traz migração; a `0.40.0` trouxe a `000038`) |
 | Motor prescritivo | `rules-v1` (único); `rules-v2` e demais shadows são somente observacionais. Proteção graduada ligada (`PROTECTION_LEVELS_ENABLED=true` no `.env.production` da VPS) |
-| Último backup preventivo | gerado pelo `deploy.sh` da versão `0.41.9` em 17/12/2026 em `/var/backups/cadencia/` (o anterior é `cadencia-20261217T225332Z.dump`, da `0.41.8`; no servidor, 14 dias). A cópia externa criptografada diária vai para o bucket `backups-vps` da Oracle, pasta `cadencia/`, com regra única "excluir após 30 dias"; o dump preventivo do deploy fica só no servidor |
+| Último backup preventivo | gerado pelo `deploy.sh` da versão `0.41.10` em 23/12/2026 em `/var/backups/cadencia/` (`cadencia-20261223T200037Z.dump`; no servidor, 14 dias). A cópia externa criptografada diária vai para o bucket `backups-vps` da Oracle, pasta `cadencia/`, com regra única "excluir após 30 dias"; o dump preventivo do deploy fica só no servidor |
 | Validação pós-deploy | `/health`, `/ready`, frontend e `GET /v1/plans/current` autenticado = 200 com a conta de smoke test; `/ready` verifica o schema; `recovery_self_reports` criada; chave `true` confirmada dentro do contêiner da API; `POST /v1/protection/recovered` sem sessão = 401 |
 
 Escopo: somente ciclismo (estrada, MTB XCO/XCM, gravel e indoor). Corrida e musculação são produtos separados.
